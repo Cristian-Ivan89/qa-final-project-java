@@ -61,7 +61,7 @@ docker pull DOCKERHUB_USERNAME/qa-final-project-java:latest
 Fișierul `.github/workflows/ci.yml` pornește la fiecare push pe branch-ul
 `main` și conține două job-uri:
 
-- `test`: face checkout, instalează Java 17 și rulează `mvn test`.
+- `test`:  rulează `mvn test`.
 - `build-and-push`: se loghează în Docker Hub, construiește imaginea și o
   publică. Rulează doar dacă job-ul `test` a trecut (`needs: test`).
 
