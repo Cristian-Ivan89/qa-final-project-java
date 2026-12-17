@@ -1,0 +1,14 @@
+TEST: GET todo returneaza status 200 si contine un title
+
+DATE DE INTRARE:
+    url = "https://jsonplaceholder.typicode.com/todos/1"
+
+PASI:
+    1. raspuns = trimite request GET la url
+    2. VERIFICA raspuns.status == 200
+    3. body = parseaza raspuns.body ca JSON
+    4. VERIFICA body contine campul "title"
+    5. VERIFICA body.title nu este gol
+
+REZULTAT ASTEPTAT:
+    Testul trece daca toate verificarile sunt adevarate, altfel esueaza.
